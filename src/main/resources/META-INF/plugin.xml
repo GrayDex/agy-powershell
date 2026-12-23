@@ -2,7 +2,7 @@
     <id>com.agy.rider.terminal</id>
     <name>Agy PowerShell Terminal</name>
     <version>1.0.0</version>
-    <vendor>Local</vendor>
+    <vendor url="https://github.com/GrayDex/agy-powershell">GrayDex</vendor>
     <description><![CDATA[
         Adds a toolbar button to JetBrains Rider that opens Windows Terminal with PowerShell 7
         running <code>agy</code> in the current project root directory.

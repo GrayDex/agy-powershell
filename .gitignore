@@ -1,0 +1,14 @@
+# Build outputs
+/build/
+/out/
+
+# JetBrains IDE
+/.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
